@@ -1,9 +1,8 @@
 #include "Snake.h"
-#include <string>
 
-int main(int argc, char* argv[])
+int main()
 {
     Snake game;
-    game.Main(argc == 2 && std::string(argv[1]) == "--record");
+    game.Main(false);
     return 0;
 }
